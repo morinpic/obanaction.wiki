@@ -1,8 +1,8 @@
 [[要望]]
 
 ## Foundation
-[doc](http://foundation.zurb.com/docs/)
-[Rails + simple_form + Foundation 5 チュートリアル](http://www.ohmyenter.com/?p=814)
+- [doc](http://foundation.zurb.com/docs/)
+- [Rails + simple_form + Foundation 5 チュートリアル](http://www.ohmyenter.com/?p=814)
 
 情報が古いのか以下コマンドでエラー
 ```
