@@ -1,5 +1,5 @@
 - [[要望]]
-- [[rubygems]]
+- [[RubyGems]]
 - [[Heroku]]
 
 ## Foundation
